@@ -136,30 +136,62 @@ body {
     z-index: 1;
 }
 
-.subtitle {
-    font-family: 'Playfair Display', serif;
-    font-size: 0.8rem;
-    font-weight: 400;
-    letter-spacing: 5px;
-    color: #888;
-    margin-bottom: 5px;
+.decorations-top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
 }
 
-.tradition-title {
-    font-weight: 700;
-    font-size: 0.9rem;
-    letter-spacing: 2px;
-    margin-bottom: 25px;
+.icon-dove, .icon-rings {
+    width: 40px;
+    height: 40px;
     color: var(--white);
-    text-transform: uppercase;
+    opacity: 0.8;
+}
+
+.icon-rings {
+    color: var(--light-gold);
+    filter: drop-shadow(0 0 5px rgba(212, 175, 55, 0.5));
+}
+
+.name-frame {
+    position: relative;
+    padding: 20px 40px;
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.name-frame::before, .name-frame::after {
+    content: '';
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border: 2px solid var(--light-gold);
+}
+
+.name-frame::before {
+    top: 0; left: 0;
+    border-right: none;
+    border-bottom: none;
+}
+
+.name-frame::after {
+    bottom: 0; right: 0;
+    border-left: none;
+    border-top: none;
 }
 
 .names {
     font-family: 'Great Vibes', cursive;
     font-size: 4rem;
     color: var(--white);
-    margin-bottom: 15px;
+    margin: 0;
     line-height: 1;
+    text-shadow: 0 0 10px rgba(255,255,255,0.3);
 }
 
 .divider {
